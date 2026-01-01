@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculatrice Java Script </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Calculatrice</h1>
+
+  <!-- le formulaire -->
+  <form>
+    <div class="groupe-champs">
+      <div class="champ">
+        <label for="nombre1">Nombre 1 :</label>
+        <input type="text" id="nombre1" placeholder="Entrez un nombre">
+      </div>
+      
+      <div class="champ">
+        <label for="nombre2">Nombre 2 :</label>
+        <input type="text" id="nombre2" placeholder="Entrez un nombre">
+      </div>
+    </div>
+
+    <!-- Le bouton calculer-->
+    <button type="button" id="btnCalculer">Calculer</button>
+  </form>
+
+    <!-- La zone des résultats -->
+  <div id="resultats">
+    <h2>Résultats</h2>
+    <p>Somme = <span id="somme"></span></p>
+    <p>Différence = <span id="difference"></span></p>
+    <p>Produit = <span id="produit"></span></p>
+    <p>Quotient = <span id="quotient"></span></p>
+  </div>
+
+    <!-- Affichage de messages d’erreurs -->
+  <p id="messageErreur"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
